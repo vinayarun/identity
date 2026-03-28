@@ -1,0 +1,36 @@
+# System files
+.DS_Store
+Thumbs.db
+
+# Virtual Environment
+venv/
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Android specific
+.gradle/
+build/
+**/build/
+*.iml
+.idea/
+local.properties
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Logs
+*.log
+android-app/*.log
+
+# Database
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+
+# Other build artifacts
+bin/
+obj/

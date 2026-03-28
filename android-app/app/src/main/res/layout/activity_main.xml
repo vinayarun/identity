@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1E1E1E"  
+    tools:context=".MainActivity">
+
+    <!-- Dark grey background -->
+
+    <!-- Scrollable content for the terminal output -->
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:padding="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toTopOf="@+id/btn_skip_group"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Welcome / Instructions -->
+            <TextView
+                android:id="@+id/tv_welcome_instructions"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:textColor="#D0D0D0" 
+                android:textSize="14sp"
+                android:text="Welcome to Identity! Answer polls to build your profile.
+\nFetching new features..."
+                android:paddingBottom="16dp"/>
+
+            <!-- Light grey text -->
+
+            <!-- Poll Question / Context -->
+            <TextView
+                android:id="@+id/tv_poll_question"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:textColor="#A0D0A0" 
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:text="Please select the option that resonates most:"
+                android:paddingBottom="8dp"/>
+
+            <!-- Light green for prompt-like text -->
+
+            <!-- Feature Options -->
+            <TextView
+                android:id="@+id/tv_option_1"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:textColor="#FFFFFF" 
+                android:textSize="14sp"
+                android:background="?attr/selectableItemBackground" 
+                android:clickable="true"
+                android:focusable="true"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="[1] Option A: I prefer dogs over cats."
+                android:gravity="start"/>
+
+            <!-- White text for options -->
+            <!-- Makes it clickable with ripple -->
+
+            <TextView
+                android:id="@+id/tv_option_2"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="[2] Option B: I prefer cats over dogs."
+                android:gravity="start"/>
+
+            <TextView
+                android:id="@+id/tv_option_3"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:background="?attr/selectableItemBackground"
+                android:clickable="true"
+                android:focusable="true"
+                android:paddingTop="4dp"
+                android:paddingBottom="4dp"
+                android:text="[3] Option C: I like both equally."
+                android:gravity="start"/>
+
+            <!-- ASCII Identity Vector Visualization Placeholder -->
+            <TextView
+                android:id="@+id/tv_identity_vector_viz"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:textColor="#00FF00" 
+                android:textSize="10sp"
+                android:gravity="center_horizontal"
+                android:paddingTop="24dp"
+                android:text="" 
+                tools:text="" />
+
+            <!-- Green for status/visuals -->
+            <!-- Initial empty, will be populated dynamically -->
+
+            <!-- Status/Feedback Line -->
+            <TextView
+                android:id="@+id/tv_status_feedback"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:fontFamily="monospace"
+                android:textColor="#FFD700" 
+                android:textSize="12sp"
+                android:text="" 
+                android:paddingTop="16dp"/>
+
+            <!-- Gold for warnings/feedback -->
+            <!-- Initial empty -->
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Skip Button (bottom) -->
+    <Button
+        android:id="@+id/btn_skip_group"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="[SKIP] this group" 
+        android:fontFamily="monospace"
+        android:textColor="#FF6666" 
+        android:backgroundTint="#3A3A3A" 
+        android:textSize="16sp"
+        android:gravity="center"
+        android:padding="12dp"
+        android:layout_margin="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Red for action -->
+    <!-- Slightly lighter dark grey for button background -->
+
+</androidx.constraintlayout.widget.ConstraintLayout>
